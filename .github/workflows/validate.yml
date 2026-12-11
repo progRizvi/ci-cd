@@ -5,6 +5,9 @@ jobs:
   validations:
     runs-on: ubuntu-latest
     steps:
+      - name: checkout
+        uses: actions/checkout@v7
+
       - name: html validate files
         run: test -f index.html
 
