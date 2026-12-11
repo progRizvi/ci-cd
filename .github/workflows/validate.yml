@@ -13,3 +13,5 @@ jobs:
 
       - name: js validate files
         run: test -f scripts.js
+      - name: js syntax validation
+        run: node --check scripts.js
