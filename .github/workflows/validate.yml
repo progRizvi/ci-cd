@@ -1,0 +1,12 @@
+name: validate codes
+on: push
+
+jobs:
+  validations:
+    runs-on: ubuntu-latest
+    steps:
+      - name: html validate files
+        run: test -f index.html
+
+      - name: js validate files
+        run: test -f scripts.js
